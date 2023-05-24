@@ -8,3 +8,6 @@
         System.out.println("Olá Mundo");
     }
 }`
+## 2 -Variaveis java
+
+https://github.com/blackwindow0000/cadernojava/blob/main/Main.java
