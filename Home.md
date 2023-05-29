@@ -12,6 +12,10 @@
 
 https://github.com/blackwindow0000/cadernojava/blob/main/Main.java
 
-## Operadores matemáticos
+## 3- Operadores matemáticos
 
 https://github.com/blackwindow0000/cadernojava/blob/main/contas.kt
+
+## 4- Condição if else kotlin
+
+https://github.com/blackwindow0000/cadernojava/blob/main/idade.kt
