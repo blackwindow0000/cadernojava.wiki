@@ -22,5 +22,6 @@ https://github.com/blackwindow0000/cadernojava/blob/main/idade.kt
 
 ## 5-Classes em Kotlin
 
+https://github.com/blackwindow0000/cadernojava/blob/main/classeskt
 
 ## 6-Classes em Java
