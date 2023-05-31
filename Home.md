@@ -26,4 +26,4 @@ https://github.com/blackwindow0000/cadernojava/blob/main/classeskt
 
 ## 6-Classes em Java
 
-https://github.com/blackwindow0000/cadernojava/blob/main/classesjv
+https://github.com/blackwindow0000/cadernojava/blob/main/classes.jv
