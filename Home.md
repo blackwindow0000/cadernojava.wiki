@@ -25,3 +25,5 @@ https://github.com/blackwindow0000/cadernojava/blob/main/idade.kt
 https://github.com/blackwindow0000/cadernojava/blob/main/classeskt
 
 ## 6-Classes em Java
+
+https://github.com/blackwindow0000/cadernojava/blob/main/classesjv
