@@ -19,3 +19,8 @@ https://github.com/blackwindow0000/cadernojava/blob/main/contas.kt
 ## 4- Condição if else kotlin
 
 https://github.com/blackwindow0000/cadernojava/blob/main/idade.kt
+
+## 5-Classes em Kotlin
+
+
+## 6-Classes em Java
