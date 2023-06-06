@@ -28,5 +28,8 @@ https://github.com/blackwindow0000/cadernojava/blob/main/classeskt
 
 https://github.com/blackwindow0000/cadernojava/blob/main/classes.jv
 
+## 7-Método java
+https://github.com/blackwindow0000/cadernojava/blob/main/Metodojv
+
 ## 9-Variaveis boolean kotlin
 https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
