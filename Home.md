@@ -27,3 +27,6 @@ https://github.com/blackwindow0000/cadernojava/blob/main/classeskt
 ## 6-Classes em Java
 
 https://github.com/blackwindow0000/cadernojava/blob/main/classes.jv
+
+## 9-Variaveis boolean kotlin
+https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
