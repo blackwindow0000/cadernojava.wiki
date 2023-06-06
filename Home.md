@@ -36,3 +36,6 @@ https://github.com/blackwindow0000/cadernojava/blob/main/Metodojv
 
 ## 9-Variaveis boolean kotlin
 https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
+
+## 10-Funções Kotlin
+https://github.com/blackwindow0000/cadernojava/blob/main/funcao.kt
