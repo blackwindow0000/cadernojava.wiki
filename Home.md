@@ -12,6 +12,9 @@
 
 https://github.com/blackwindow0000/cadernojava/blob/main/variaveis.java
 
+## Ola Mundo Kotlin e variaveis
+https://github.com/blackwindow0000/cadernojava/blob/main/olamundo.kt
+
 ## 3- Operadores matemáticos
 
 https://github.com/blackwindow0000/cadernojava/blob/main/contas.kt
