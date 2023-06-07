@@ -39,3 +39,6 @@ https://github.com/blackwindow0000/cadernojava/blob/main/varbooleans.kt
 
 ## 10-Funções Kotlin
 https://github.com/blackwindow0000/cadernojava/blob/main/funcao.kt
+
+## Funções Kotlin (passando parâmetros)
+https://github.com/blackwindow0000/cadernojava/blob/main/funcoes3.kt
