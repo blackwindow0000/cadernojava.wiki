@@ -43,5 +43,8 @@ https://github.com/blackwindow0000/cadernojava/blob/main/funcao.kt
 ## 11-Funções Kotlin (passando parâmetros)
 https://github.com/blackwindow0000/cadernojava/blob/main/funcoes3.kt
 
-## 13-
+## 12- Classe e metodo kotlin
+https://github.com/blackwindow0000/cadernojava/blob/main/classekt2
+
+## 13-Calculadora Kotlin
 https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
