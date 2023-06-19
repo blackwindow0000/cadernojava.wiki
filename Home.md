@@ -48,3 +48,6 @@ https://github.com/blackwindow0000/cadernojava/blob/main/classekt2
 
 ## 13-Calculadora Kotlin
 https://github.com/blackwindow0000/cadernojava/blob/main/Calculadora.kt
+
+## 14-Equação 2º grau
+https://github.com/blackwindow0000/cadernojava/blob/main/equa%C3%A7ao.kt
